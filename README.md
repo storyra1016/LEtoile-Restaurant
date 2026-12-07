@@ -1,4 +1,4 @@
-# 法式餐廳會員點餐系統（L'Étoile Restaurant）
+# 法式餐廳點餐系統（L'Étoile Restaurant）
 
 以法式餐廳為情境，使用 C# Windows Forms 與 SQL Server 製作的會員點餐系統，模擬 POS 點餐流程：會員登入／註冊、餐點選購、規則式推薦、購物車結帳與熱銷分析圖表。
 
