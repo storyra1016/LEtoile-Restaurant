@@ -8,7 +8,7 @@
 
 | 項目 | 說明 |
 |---|---|
-| 專題名稱 | 法式餐廳會員點餐系統 |
+| 專題名稱 | 法式餐廳點餐系統 |
 | 開發工具 | Visual Studio 2022 |
 | 使用技術 | C# Windows Forms、SQL Server、DataGridView、ListBox、PictureBox、Chart |
 | 核心功能 | 會員登入、會員註冊、餐點選購、推薦搭配、購物車結帳、熱銷分析 |
